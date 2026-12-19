@@ -1,7 +1,15 @@
 
-<p align="center">
-  <img src="./banner-editorial.svg" alt="Jatziri García — Algorithmic Mathematics Student" width="100%">
+
+<h1>Hi, I'm Jatziri García.</h1>
+
+<p>
+  <strong>Algorithmic Mathematics Student · ESFM–IPN</strong>
 </p>
+
+<p>
+  Interested in Artificial Intelligence and Cybersecurity.
+</p>
+
 
 
 ---

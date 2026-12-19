@@ -1,9 +1,7 @@
 
-<h1 align="center">Jatziri García</h1>
-
-<h3 align="center">
-Algorithmic Mathematics · Artificial Intelligence · Cybersecurity
-</h3>
+<p align="center">
+  <img src="./banner-editorial.svg" alt="Jatziri García — Algorithmic Mathematics Student" width="100%">
+</p>
 
 <p align="center">
 From mathematical theory to intelligent systems.

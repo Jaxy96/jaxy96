@@ -13,16 +13,11 @@ From mathematical theory to intelligent systems.
 
 ## About me
 
-I am an Algorithmic Mathematics student at the 
-School of Physics and Mathematics (ESFM), 
-National Polytechnic Institute (IPN), Mexico.
+I am an Algorithmic Mathematics student at the Escuela Superior de Física y Matemáticas (ESFM), Instituto Politécnico Nacional (IPN), Mexico.
 
-My interests lie at the intersection of mathematics, 
-computer science and artificial intelligence.
+I am interested in artificial intelligence and cybersecurity, two fields in which I aspire to specialize.
 
-I am particularly interested in understanding how 
-mathematical models and computational algorithms 
-can solve real-world problems.
+My academic interests include mathematical modeling, optimization, probability, statistics and algorithm design.
 
 ## Areas of interest
 

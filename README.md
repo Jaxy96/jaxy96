@@ -1,6 +1,6 @@
 
 
-<h1>Hi, I'm Jatziri García.</h1>
+<h1> Jatziri García</h1>
 
 <p>
   <strong>Algorithmic Mathematics Student · ESFM–IPN</strong>

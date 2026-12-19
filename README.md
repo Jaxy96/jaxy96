@@ -3,9 +3,6 @@
   <img src="./banner-editorial.svg" alt="Jatziri García — Algorithmic Mathematics Student" width="100%">
 </p>
 
-<p align="center">
-From mathematical theory to intelligent systems.
-</p>
 
 ---
 
